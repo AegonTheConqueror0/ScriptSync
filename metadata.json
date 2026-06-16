@@ -1,0 +1,6 @@
+{
+  "name": "Podcast Audio Recorder & Lyric Encoder",
+  "description": "High-quality desktop audio recording studio with input selector, PCM WAV exports, interactive teleprompter script editor, and AI transcription to synchronized lyric (LRC) format.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
